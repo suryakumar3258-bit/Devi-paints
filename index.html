@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devi Paints | Premium Paint Store in Eluru</title>
+    <meta name="description" content="Devi Paints is your trusted destination in Eluru for high-quality paints, expert advice, and same-day delivery. Transform your space with us!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <svg viewBox="15 -5 70 110" width="48" height="48" class="dp-icon" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="dp-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#059669" />
+                            <stop offset="33%" stop-color="#2563EB" />
+                            <stop offset="66%" stop-color="#9333EA" />
+                            <stop offset="100%" stop-color="#E11D48" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M 40 10 L 40 50 A 17.5 17.5 0 1 1 40 15 C 45 15 55 15 60 15 A 17.5 17.5 0 1 1 60 50 L 60 90" fill="none" stroke="url(#dp-grad)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span class="logo-text"><span class="text-devi">devi</span> <span class="text-paints">paints</span></span>
+            </a>
+            
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#products" class="nav-link">Products</a></li>
+                    <li><a href="#why-us" class="nav-link">Why Us</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="tel:+919849163667" class="btn btn-primary d-none-mobile">Call Now</a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Sticky Call Button -->
+    <a href="tel:+919849163667" class="mobile-sticky-btn">
+        <svg fill="currentColor" viewBox="0 0 24 24" class="icon"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        Call Now
+    </a>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <h1 class="hero-title">Premium Paints for Beautiful, Lasting Spaces</h1>
+                <p class="hero-subtitle">Your trusted destination in Eluru for high-quality paints, expert advice, and same-day delivery.</p>
+                <div class="hero-btns">
+                    <a href="tel:+919849163667" class="btn btn-primary btn-lg">Call Now</a>
+                    <a href="#contact" class="btn btn-secondary btn-lg">Get Directions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text fade-in-left">
+                    <h2 class="section-title">Your Local Paint Experts in Eluru</h2>
+                    <p class="section-description">Devi Paints is a trusted name in Eluru, known for delivering high-quality paints and exceptional customer service. Whether you're renovating your home or starting a new project, we help you choose the perfect colors and finishes with ease.</p>
+                    <p class="section-description">We combine our vast industry knowledge with a commitment to customer satisfaction, making sure that your space is transformed into something you’re truly proud of.</p>
+                    <ul class="about-list">
+                        <li><svg class="icon"><path d="M5 13l4 4L19 7"/></svg> Trust, reliability, and satisfaction in every purchase.</li>
+                        <li><svg class="icon"><path d="M5 13l4 4L19 7"/></svg> Positioned as a trusted neighborhood paint expert.</li>
+                    </ul>
+                </div>
+                <div class="about-image fade-in-right">
+                    <div class="image-wrapper">
+                        <img src="assets/product.png" alt="Premium Paints by Devi Paints" loading="lazy">
+                        <div class="experience-badge">
+                            <span class="stars">★★★★★</span>
+                            <span>4.7 Star Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section products bg-light" id="products">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <h2 class="section-title">Everything You Need for Perfect Walls</h2>
+                <p class="section-subtitle">Premium quality products, affordable pricing, and expert recommendations.</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Interior Paints -->
+                <div class="product-card fade-in-up" style="transition-delay: 0.1s;">
+                    <div class="product-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/></svg>
+                    </div>
+                    <h3>Interior Paints</h3>
+                    <p>Beautiful matte, eggshell, and gloss finishes that bring warmth and elegance to your living spaces.</p>
+                </div>
+                <!-- Exterior Paints -->
+                <div class="product-card fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="product-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <h3>Exterior Paints</h3>
+                    <p>Weather-resistant, durable paints formulated to protect and beautify your home's exterior.</p>
+                </div>
+                <!-- Primers & Coatings -->
+                <div class="product-card fade-in-up" style="transition-delay: 0.3s;">
+                    <div class="product-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+                    </div>
+                    <h3>Primers & Coatings</h3>
+                    <p>Essential base layers that ensure optimal paint adhesion and longevity for any surface.</p>
+                </div>
+                <!-- Waterproofing -->
+                <div class="product-card fade-in-up" style="transition-delay: 0.4s;">
+                    <div class="product-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                    </div>
+                    <h3>Waterproofing</h3>
+                    <p>Advanced waterproofing solutions to protect your home from moisture, leaks, and damage.</p>
+                </div>
+                <!-- Tools -->
+                <div class="product-card fade-in-up" style="transition-delay: 0.5s;">
+                    <div class="product-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 2h4v7h-4zM8 9h8a2 2 0 0 1 2 2v2H6v-2a2 2 0 0 1 2-2zM6 13h12v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-9z"/></svg>
+                    </div>
+                    <h3>Painting Tools</h3>
+                    <p>High-quality brushes, rollers, trays, and masking tapes for a professional application.</p>
+                </div>
+                <!-- Contact Us tile -->
+                <div class="product-card cta-card fade-in-up" style="transition-delay: 0.6s;">
+                    <h3>Need Advice?</h3>
+                    <p>Our experts are ready to help you find the perfect paint.</p>
+                    <a href="tel:+919849163667" class="btn btn-primary mt-3">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section why-us" id="why-us">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <h2 class="section-title">Why Choose Devi Paints?</h2>
+                <p class="section-subtitle">We don't just sell paint; we deliver an experience.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-item fade-in-up">
+                    <div class="feature-icon">⭐</div>
+                    <h4>High-Quality Products</h4>
+                    <p>We source only the best brands to promise a smooth finish and long-lasting vibrancy.</p>
+                </div>
+                <div class="feature-item fade-in-up" style="transition-delay: 0.1s;">
+                    <div class="feature-icon">🤝</div>
+                    <h4>Friendly & Expert Staff</h4>
+                    <p>Our knowledgeable team helps you select exactly what you need with a smile.</p>
+                </div>
+                <div class="feature-item fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="feature-icon">🚚</div>
+                    <h4>Same-Day Delivery</h4>
+                    <p>Don't let your project stall. Get your paints delivered to your doorstep today.</p>
+                </div>
+                <div class="feature-item fade-in-up" style="transition-delay: 0.3s;">
+                    <div class="feature-icon">💰</div>
+                    <h4>Competitive Pricing</h4>
+                    <p>Premium quality doesn't have to break the bank. Enjoy honest, affordable pricing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery bg-light" id="gallery">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <h2 class="section-title">Our Store Gallery</h2>
+                <p class="section-subtitle">Take a look inside Devi Paints.</p>
+            </div>
+            
+            <div class="carousel-container fade-in-up">
+                <button class="carousel-btn prev-btn" id="prev-btn" aria-label="Previous image">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <div class="carousel-track-wrapper">
+                    <div class="carousel-track" id="gallery-track">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepBdJq7i5187chaDwe4OQ_8_9M82Jy9-WkMuHl7c-KQ-PbbwiaBzGXtyUF1q-v8FuBvx2tNlIEynNwrJWIiibLmXVY_8-P9sH9zUfhwzxLqB_kO694uy0-2tTVquvT78feOExOL=s1360-w1360-h1020-rw" alt="Devi Paints Store Photo 1" class="carousel-img">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweos4CF_wcbtAQvjZaiJ73ZPHIbz4idPvVwhvU4m9kgZORBtv50yQMYCaQUf_75JzTUZuz4F84ldus1MY7negPPdbpKZ17PPjo_u-bkqg0agv3TaXNosTuCDW1_p2jI6poaCSG8J=s1360-w1360-h1020-rw" alt="Devi Paints Store Photo 2" class="carousel-img">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqdx13hyvW5cgjtIGxmhGwpZXOYOfTO3pz38LJxcVmWW06lbpJk5-HKhFCaF0K1ReHpAfOgPcMM0uECuq192i28_ZWd0GYLdKQGlV0t_IZH9BoG8QZfh8VDkYv3YXMB5TTVtq7u=s1360-w1360-h1020-rw" alt="Devi Paints Store Photo 3" class="carousel-img">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqOMj4FOxiOsdsEtXMfPz_Rv082kWQUmln8-T7RkxHI1BdR7Rx7131qUnDJKscYFR5aRfk6jaG-Pp-V3HBzb_LxfB6lU9HO-CspXIGYwmiwHbh7Qtl7pgclY2x6sZKN-V8-lKbb=s1360-w1360-h1020-rw" alt="Devi Paints Store Photo 4" class="carousel-img">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqfbm2KOaXt7JIxEdxsKXa0XrZifdQpCvq9845j2lMATfdzPsWwWTNW2z91ZPFhH0twSYrZ2QIyQm-B3SH_78L8RD_kXopTmlqE6sEI6HAVw6BD1nV3Gl4NpnkMvScThg37IdWN9w=s1360-w1360-h1020-rw" alt="Devi Paints Store Photo 6" class="carousel-img">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweprpVPaXfHpEbzoVgUUjSv95rn1gO6qcj4j6wTLqYTP86C_v4Mw3i-dRZR-jHCYFKbHwDD7kWUpIxKhnWc97N93k73x7t1UjaQdfbCy1j6s05aXrn85jvNv_X_fUa7qQchq0GoDBw=s1360-w1360-h1020-rw" alt="Devi Paints Store Photo 7" class="carousel-img">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepa5ybGFjJQyTGU14QCCNnd6QrdGSE8f7Ua2dTwkf6K2Ppd-Td9iuqy8UWHYSl5KRt1LEK-yGEl4SKsmtP_0Mg7UrkBOVbMwOVTaxbE1RSgNva1lyvXjrggSwHge46Ch8_weW9t=s1360-w1360-h1020-rw" alt="Devi Paints Store Photo 8" class="carousel-img">
+                    </div>
+                </div>
+                <button class="carousel-btn next-btn" id="next-btn" aria-label="Next image">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="reviews">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Don't just take our word for it. See why the Eluru community loves us.</p>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card fade-in-up">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"All the paints available at wholesale price in this locality.. We don't have to go near 1 Town to bring paints anymore. Further the staff are customer friendly and warm.. Loved the place.."</p>
+                    <div class="review-author">- Ravizzz B</div>
+                </div>
+                <div class="review-card fade-in-up" style="transition-delay: 0.1s;">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Wide Range Of Products available. Very Low Prices compared to others. Valuable Customer Service. Well knowledge staff and employees in work as well as in suggestions."</p>
+                    <div class="review-author">- Siddu</div>
+                </div>
+                <div class="review-card fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Excellent customer service with reasonable prices"</p>
+                    <div class="review-author">- Ranjith Kumar</div>
+                </div>
+                <div class="review-card fade-in-up" style="transition-delay: 0.3s;">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Best Quality Paints in Eluru"</p>
+                    <div class="review-author">- Mr.Portrait's Photography</div>
+                </div>
+                <div class="review-card fade-in-up" style="transition-delay: 0.4s;">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"All Paints and related items available @ reasonable price"</p>
+                    <div class="review-author">- VIJAYALAKSHMI COMPUTERS</div>
+                </div>
+                <div class="review-card fade-in-up" style="transition-delay: 0.5s;">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Authorized dealer for Asian Paints"</p>
+                    <div class="review-author">- Ujwal Sai Kumar Koppula</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-section">
+        <div class="container cta-container fade-in-up">
+            <h2 class="cta-title">Ready to Transform Your Space?</h2>
+            <p class="cta-subtitle">Visit today and get expert guidance instantly. Your dream walls are just one stop away.</p>
+            <div class="cta-btns">
+                <a href="tel:+919849163667" class="btn btn-primary btn-lg">Call Now</a>
+                <a href="#contact" class="btn btn-secondary btn-lg bg-transparent">Visit Store</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info fade-in-left">
+                    <h2 class="section-title">Visit Our Store</h2>
+                    
+                    <div class="info-block">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Shop No: 1 & 2, DR No: 8-63/1,<br>Gavaravaram, Sriramnagar 7th Road,<br>Ashok Nagar, Eluru-534002, Andhra Pradesh</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <div class="info-icon">📞</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+919849163667" class="contact-link">+91 98491 63667</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <div class="info-icon">⏰</div>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>8:00 AM – 9:00 PM (All Days)</p>
+                        </div>
+                    </div>
+                    
+                    <a href="https://maps.google.com/?q=Devi+Paints,+P3FP+G66,+Sanivarapupeta+Rd,+Sriram+Nagar,+Xaviernagar,+Andhra+Pradesh+534003,+India" target="_blank" class="btn btn-primary mt-3">Get Directions</a>
+                </div>
+                
+                <div class="contact-map fade-in-right">
+                    <!-- Updated Map embed for precise requested location -->
+                    <iframe src="https://maps.google.com/maps?width=100%25&amp;height=400&amp;hl=en&amp;q=Devi%20Paints,%20P3FP+G66,%20Sanivarapupeta%20Rd,%20Sriram%20Nagar,%20Xaviernagar,%20Andhra%20Pradesh%20534003,%20India+(Devi%20Paints)&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=B&amp;output=embed" width="100%" height="400" style="border:0; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo text-white">
+                    <svg viewBox="15 -5 70 110" width="48" height="48" class="dp-icon" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="dp-grad-footer" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#059669" />
+                                <stop offset="33%" stop-color="#2563EB" />
+                                <stop offset="66%" stop-color="#9333EA" />
+                                <stop offset="100%" stop-color="#E11D48" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M 40 10 L 40 50 A 17.5 17.5 0 1 1 40 15 C 45 15 55 15 60 15 A 17.5 17.5 0 1 1 60 50 L 60 90" fill="none" stroke="url(#dp-grad-footer)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span class="logo-text"><span class="text-devi">devi</span> paints</span>
+                </a>
+                <p class="mt-2 text-gray">Premium paints for beautiful, lasting spaces in Eluru.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#why-us">Why Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Devi Paints. All rights reserved. | Eluru, AP</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
